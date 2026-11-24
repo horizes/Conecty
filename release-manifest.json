@@ -1,12 +1,82 @@
 {
-  "release": "R41-2026-11-08",
-  "api": "CONECTY-API-2026-10-26-R12",
-  "tests": 263,
+  "release": "R42-2026-11-23",
+  "api": "conecty-api-v42",
+  "tests": 266,
   "files": [
     {
       "path": ".nojekyll",
       "bytes": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "ATUALIZACAO-DIARIA-E-APPS.md",
+      "bytes": 9579,
+      "sha256": "9161d62d9853ad58e228b941d59534edf2cd44572629c850ddc60b7ab6003b88"
+    },
+    {
+      "path": "ATUALIZACAO-R9.md",
+      "bytes": 2490,
+      "sha256": "a1fe83bbfc41f482c34b26234ae945915b9e1bb36b419f0b1526b5e7ec643449"
+    },
+    {
+      "path": "ATUALIZAR-ACESSOS.md",
+      "bytes": 4448,
+      "sha256": "0515fb1cfcb718236c37018ba9f85acaf945104057a06e41e396973574004555"
+    },
+    {
+      "path": "CADASTRO-POR-CONVITE.md",
+      "bytes": 4522,
+      "sha256": "fb32be2d369bf9a4cde60cea00bcc451139ea52df087ff26d934e78ff4c80f6e"
+    },
+    {
+      "path": "COMO-PUBLICAR.md",
+      "bytes": 18603,
+      "sha256": "d7ff0895aa809b26dbc65da3afb4fb586db74099a5f68f860dd860377c8d4ce7"
+    },
+    {
+      "path": "DFC-AUTOMATICA.md",
+      "bytes": 3743,
+      "sha256": "19c0830394e1e20d980669e788c50e2e3ed53792070220fa559e69298e0f4fe8"
+    },
+    {
+      "path": "DFC-PERSONALIZACAO.md",
+      "bytes": 3743,
+      "sha256": "19c0830394e1e20d980669e788c50e2e3ed53792070220fa559e69298e0f4fe8"
+    },
+    {
+      "path": "LOGO-E-HORARIO.md",
+      "bytes": 8327,
+      "sha256": "b49bd61b1662526c0f86abf348cba9809b46023b5b2c842ae5762525e14661e2"
+    },
+    {
+      "path": "Manrope-OFL.txt",
+      "bytes": 4387,
+      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+    },
+    {
+      "path": "OPERACAO-E-RECUPERACAO-R11.md",
+      "bytes": 6165,
+      "sha256": "e255cec438168037e9f1ba135ac7d7c292146629474d89979feafdab5b0fcd2d"
+    },
+    {
+      "path": "PASSO-A-PASSO-OMIE.md",
+      "bytes": 18603,
+      "sha256": "d7ff0895aa809b26dbc65da3afb4fb586db74099a5f68f860dd860377c8d4ce7"
+    },
+    {
+      "path": "PASSO-A-PASSO-SUPABASE.md",
+      "bytes": 18603,
+      "sha256": "d7ff0895aa809b26dbc65da3afb4fb586db74099a5f68f860dd860377c8d4ce7"
+    },
+    {
+      "path": "README.md",
+      "bytes": 886,
+      "sha256": "ff9374ef5302309309cc50738dfc795645fc08ab6f5ae7e3a8dd9fde9355abc5"
+    },
+    {
+      "path": "admin.html",
+      "bytes": 15092,
+      "sha256": "d63a9ee831a807a3da3a8da771428eeb400574fde9c0568659a41b037a8c723f"
     },
     {
       "path": "admin/icon-192.png",
@@ -20,8 +90,8 @@
     },
     {
       "path": "admin/index.html",
-      "bytes": 15123,
-      "sha256": "2094c7e54a3c8d9cb635b848090523c80386bb53dd9747f635a91e38a5a10e8b"
+      "bytes": 15088,
+      "sha256": "68db41d617839cdc06fc4dd26950905c2df30d884ff079d32e9d22b23544330e"
     },
     {
       "path": "admin/manifest.webmanifest",
@@ -30,8 +100,8 @@
     },
     {
       "path": "admin/painel.html",
-      "bytes": 15110,
-      "sha256": "9f71b9757efb8e23bf1fe524f1b8164bf464015cb8fb1651320a154388659199"
+      "bytes": 15125,
+      "sha256": "e43601dee50667eb1b42191fa8dd0fc3d771d01419f5aebea3673274879ac388"
     },
     {
       "path": "admin/sw.js",
@@ -39,29 +109,24 @@
       "sha256": "ea1c9212e8b64e8218a70af7fba7632a77d9df35cc194f0c0d873f98a982d9cd"
     },
     {
-      "path": "admin.html",
-      "bytes": 15133,
-      "sha256": "45c0315666b1661e81cba17f4b2f3907459d2c6e856395ddbbcf3020f163c2fb"
-    },
-    {
       "path": "apple-touch-icon.png",
       "bytes": 15737,
       "sha256": "65206a67e828ed7fd133afe0c22db96615979db88ba5fcc711618d72a5ab253c"
     },
     {
-      "path": "assets/admin-BOX5LIIK.js",
-      "bytes": 86076,
-      "sha256": "57e72a460bacd8b00c95d46b144acd97d189f99259f85b55e05ac33bfd204682"
+      "path": "assets/admin-SFN6UMEP.js",
+      "bytes": 87555,
+      "sha256": "9ba654a3bf912b949611d21e09c9199b142d3cbef1494ba4e0929ba238ffd5ac"
     },
     {
-      "path": "assets/client-XHDCA3I7.js",
+      "path": "assets/client-ETKESLVB.js",
       "bytes": 1453,
-      "sha256": "b2f018b8f460aa649723a7603c9062db88b851a19ac7aeb26615cc5dc2a0ee4d"
+      "sha256": "f55d9ae94cfa0be0202523972a8e951a4c175ac3b76d857969e25ae231c76467"
     },
     {
-      "path": "assets/demo-S5LE37KO.js",
+      "path": "assets/demo-II46GXZX.js",
       "bytes": 600,
-      "sha256": "48cff6bf25bbd99f632ee31296508654cf4ad5d322cc44670035fc862c241265"
+      "sha256": "13d65d8f0bc43fdf19d509aeb27cc4f86720a728064a626a63b3cb219441e0f8"
     },
     {
       "path": "assets/install-6GJWISJW.js",
@@ -69,14 +134,14 @@
       "sha256": "90c4b0498067c21a456d9aedbb0c8c59ffb7325575fa0a39029b6aeddca515f6"
     },
     {
-      "path": "assets/login-UNICSKUY.js",
+      "path": "assets/login-ZIM6NSQM.js",
       "bytes": 741,
-      "sha256": "95113871661bbbc95ca65d38edef16a6870885dce8cb3b9638fa74af01692312"
+      "sha256": "75ae34bbe7eff6364292356c8ec3d9d7d5e29cae7b61e39da4b962b56c6a6cff"
     },
     {
-      "path": "assets/registration-BW7SBMIC.js",
-      "bytes": 8875,
-      "sha256": "16a2d0a40032fd9aa6fef014948afe5a76dce35b5def3d88e22eb158acc79622"
+      "path": "assets/registration-XJ666IUC.js",
+      "bytes": 8874,
+      "sha256": "6f3933194082ed5d681d12a9d147d3c01c9f309a22f727d4cb4d02fb4d05a884"
     },
     {
       "path": "assets/shared-2DO3ESX3.js",
@@ -84,9 +149,9 @@
       "sha256": "98ac83daf444d7365c373f34da694715d5f149d7a1083d6484f1a8641ac4bb4f"
     },
     {
-      "path": "assets/shared-6V42S2LH.js",
-      "bytes": 3732,
-      "sha256": "801dd8da11774afdad9daf170216028e53a2352273bbc692877604db573c7054"
+      "path": "assets/shared-5FAZAHPC.js",
+      "bytes": 18736,
+      "sha256": "cf424e87183adf62bdb2364dbe3d36f2e815f6e11addf594a83f0a0b324f1818"
     },
     {
       "path": "assets/shared-6YBGBBIT.js",
@@ -94,14 +159,19 @@
       "sha256": "71cff3618f7fc654104b27212ac3b169fc0555e49d6c6f5fa326d7f79d618e9a"
     },
     {
-      "path": "assets/shared-B6XC2A3B.js",
-      "bytes": 15658,
-      "sha256": "04e646e52c04db71829e574db50e980bc136f4813e99eadb49faa7a28a2bdc88"
-    },
-    {
       "path": "assets/shared-DW7E5RG5.js",
       "bytes": 1211,
       "sha256": "4c8b4bc44f757a25267af74f511dbaa949d0bdfbf8f79d76ef0b3c8d45ecf317"
+    },
+    {
+      "path": "assets/shared-EREUSJ3A.js",
+      "bytes": 3732,
+      "sha256": "3640b6177598bf0db67fdc67336c094e15e2dc5ddc6751e804ef98d1c0db4fe8"
+    },
+    {
+      "path": "assets/shared-FFA22YOK.js",
+      "bytes": 15657,
+      "sha256": "a9af041ba6f7ed41b752479d06103ccb530cb1f55b7e71572ac98540fc899cfb"
     },
     {
       "path": "assets/shared-HFY3KF5W.js",
@@ -124,11 +194,6 @@
       "sha256": "fbbe373dfa1b781410fc69e503675a06a2dc2ffb4f3f636b6b4a655ec9d619ac"
     },
     {
-      "path": "assets/shared-L3DBIJET.js",
-      "bytes": 482444,
-      "sha256": "13d504a21e807a971ab413a71cde5eaeba8decf9bdba15f91e66dc2cd732a8b5"
-    },
-    {
       "path": "assets/shared-N2CXHK2I.js",
       "bytes": 34616,
       "sha256": "fe321036bc7309032125312f170c9322af5fa4f6e005b80229738f2b459fa478"
@@ -142,6 +207,11 @@
       "path": "assets/shared-OL5I5Z75.js",
       "bytes": 1682,
       "sha256": "542ea672d0f74a24104bca707368568d358a923de57304079b6a7db0d0846ac2"
+    },
+    {
+      "path": "assets/shared-QN3UCEH6.js",
+      "bytes": 483323,
+      "sha256": "f4822316df4f326cf9e9d46a6a82df6b3699039819bab47a62db0e05c36d5ea0"
     },
     {
       "path": "assets/shared-RTFT6GKY.js",
@@ -159,9 +229,9 @@
       "sha256": "8047b96b5df80c751638759ae930025098e52d4dcb23c3b6b5713e5322586757"
     },
     {
-      "path": "assets/shared-TA5GJWUP.js",
-      "bytes": 18738,
-      "sha256": "aa2c3f8f9a003eca031abf8ad0438e1ae32c2b054d60a5eb564a9a40a962589b"
+      "path": "assets/shared-UB4BO24A.js",
+      "bytes": 15880,
+      "sha256": "cacb08902d6f70861145944c3a184a18e2039abc783a01af5340efab6e21fbf0"
     },
     {
       "path": "assets/shared-UGMBVTON.js",
@@ -174,11 +244,6 @@
       "sha256": "9dbaaa1b267ebd74b96fc498735a78d76804f1e96e532871291c937cf83694e7"
     },
     {
-      "path": "assets/shared-UU4PDZEQ.js",
-      "bytes": 15880,
-      "sha256": "3b761e269f3ed751e3baa1be28badb2ca3943a0f6a5d621b563beab360f2442e"
-    },
-    {
       "path": "assets/shared-VM2VFSYK.js",
       "bytes": 32049,
       "sha256": "9c6ea1e78dca60331cda4dae33434acc7273b8a7d366980bed69bea2e44ba980"
@@ -189,24 +254,9 @@
       "sha256": "d580ccfc38f85e759021e02054f7b98dad680cbd826410f95c736030dd835f8a"
     },
     {
-      "path": "assets/start-11b2b0e6dacf.js",
-      "bytes": 1445,
-      "sha256": "11b2b0e6dacf3c26d78a50d543fa16d29670fe86d4478b160871ba74db963c0e"
-    },
-    {
-      "path": "assets/start-166f9d5244fc.js",
-      "bytes": 1452,
-      "sha256": "166f9d5244fc14f6f5c4033d8839f006358284b145dd98ec44b4a9a9d783ade4"
-    },
-    {
-      "path": "assets/start-198359ea10b3-admin.js",
-      "bytes": 1445,
-      "sha256": "be15b0a8ff0c0344c06d28772532b3dc38564fc7b617ef6436dcadd226492faf"
-    },
-    {
-      "path": "assets/start-198359ea10b3.js",
-      "bytes": 1446,
-      "sha256": "198359ea10b392b1a03fa38fb459e6e649cde76cb8f88d726be1811d0c1301ad"
+      "path": "assets/start-253c8aff70e1.js",
+      "bytes": 1444,
+      "sha256": "253c8aff70e10b27cc70822f22604aadc4cd6bd50f4cd735eb9b1af9f5529335"
     },
     {
       "path": "assets/start-260825eb7539.js",
@@ -214,19 +264,34 @@
       "sha256": "260825eb75390249fa503bd994dd998d36e7c37d59877139d375ea6dc2ddee4f"
     },
     {
-      "path": "assets/start-ca2f544e8de2.js",
+      "path": "assets/start-4b3596e1c002-admin.js",
+      "bytes": 1445,
+      "sha256": "7860fcbb3b9d17ae46bd9fa25b5bed5382c3b2c144ab3505297e07b5486171fa"
+    },
+    {
+      "path": "assets/start-4b3596e1c002.js",
+      "bytes": 1446,
+      "sha256": "4b3596e1c0024552261f621d4a2219060b0731833c4ad9cfe2a8a35769da3bda"
+    },
+    {
+      "path": "assets/start-5c622e22698a.js",
+      "bytes": 1452,
+      "sha256": "5c622e22698a06914bb1ce208bd2a77ec3db9c94201acd682938324e96858418"
+    },
+    {
+      "path": "assets/start-69ac60a8e1c0.js",
+      "bytes": 1445,
+      "sha256": "69ac60a8e1c0c70d7230d67ed328d616c8d61887ffe33ca5cfb31cd049022dfc"
+    },
+    {
+      "path": "assets/start-99f01b795d7f.js",
+      "bytes": 1444,
+      "sha256": "99f01b795d7f1120ec949b25ba046ac751d7df98522dd96aff4b8595d7c925c7"
+    },
+    {
+      "path": "assets/start-b332ce5f0a0e.js",
       "bytes": 1451,
-      "sha256": "ca2f544e8de226e86942ef69080acc823699be407f72d5db46b0683c6004ea5a"
-    },
-    {
-      "path": "assets/start-cee0091354ac.js",
-      "bytes": 1444,
-      "sha256": "cee0091354ac521d43dd12c7721327ada33540148e568eb8cf2450f42fbf28b1"
-    },
-    {
-      "path": "assets/start-d66f7a4dab70.js",
-      "bytes": 1444,
-      "sha256": "d66f7a4dab702be3f95f1ee92390edc2239d55b3a04876e6110755ea2479adeb"
+      "sha256": "b332ce5f0a0e4c7f5ac99f46a4b31febee410759077ba4fc0ec5c81303b6fc3f"
     },
     {
       "path": "assets/style-a5ad7012e93b.css",
@@ -234,34 +299,24 @@
       "sha256": "a5ad7012e93bd169e301e88e44aa97f1b00d19fbb56d272de8079c064e3255a7"
     },
     {
-      "path": "ATUALIZACAO-DIARIA-E-APPS.md",
-      "bytes": 9579,
-      "sha256": "9161d62d9853ad58e228b941d59534edf2cd44572629c850ddc60b7ab6003b88"
-    },
-    {
-      "path": "ATUALIZACAO-R9.md",
-      "bytes": 2490,
-      "sha256": "a1fe83bbfc41f482c34b26234ae945915b9e1bb36b419f0b1526b5e7ec643449"
-    },
-    {
-      "path": "ATUALIZAR-ACESSOS.md",
-      "bytes": 4448,
-      "sha256": "0515fb1cfcb718236c37018ba9f85acaf945104057a06e41e396973574004555"
-    },
-    {
       "path": "cadastro-admin.html",
-      "bytes": 15034,
-      "sha256": "5c17fa314803d3c68b85d446b0e8c50790723a9e2c0494dae9f2c6e34ad019cd"
+      "bytes": 14993,
+      "sha256": "87655dcd6ab7d323e7cf304e5876b3609475f48e84626b6750a1e20a30803973"
     },
     {
       "path": "cadastro-cliente.html",
-      "bytes": 15026,
-      "sha256": "6c6eae98a140cb2ae46db286b0dc09920e2e400b1f3421ca0ba4bf8ecc701022"
+      "bytes": 14985,
+      "sha256": "66e9caf65f5de18fbbd86bef80573527411115181c6ea2fa8b2f3a2da87edf60"
     },
     {
-      "path": "CADASTRO-POR-CONVITE.md",
-      "bytes": 4522,
-      "sha256": "fb32be2d369bf9a4cde60cea00bcc451139ea52df087ff26d934e78ff4c80f6e"
+      "path": "cliente-demo.html",
+      "bytes": 14909,
+      "sha256": "8dc0b7825f99fe34599cffcf87dbe65a9cc74d5ea7b00cb166c413b14f565973"
+    },
+    {
+      "path": "cliente.html",
+      "bytes": 15127,
+      "sha256": "78cbd21a5863eba976bca073768183354e5197b6d20d642d7b7825c161e6afa8"
     },
     {
       "path": "cliente/icon-192.png",
@@ -275,13 +330,13 @@
     },
     {
       "path": "cliente/index.html",
-      "bytes": 15136,
-      "sha256": "0018799f7d47e5f80a161a7d064912a3b8c1977deaa737af82eddb95faff84b3"
+      "bytes": 15095,
+      "sha256": "04fd1ca03ab5793a1e65c30416e501e8d47a638da90045009bbd491621cfe8c9"
     },
     {
       "path": "cliente/instalar.html",
-      "bytes": 15142,
-      "sha256": "140c7d2028b6584bcb871c50ff922c9ee9af53f1a2ac840b3fcaa95a1df6a0d6"
+      "bytes": 15098,
+      "sha256": "11b9c17bec026aefbda17da374932b9bf6544cb4197dfeb94aaf3f0eb6293946"
     },
     {
       "path": "cliente/manifest.webmanifest",
@@ -290,28 +345,13 @@
     },
     {
       "path": "cliente/painel.html",
-      "bytes": 15108,
-      "sha256": "814db1f67340bed4c9c8ae2d5296a605565ce8dc0d3c9ed53e61531d96cfb857"
+      "bytes": 15121,
+      "sha256": "825f3c61dfdfd296e2711c342dc432eef7250b407d1b5d9511c30b02ead9e8b8"
     },
     {
       "path": "cliente/sw.js",
       "bytes": 2184,
       "sha256": "bde48dfcd58f62d2a5faa12e7128affec554ff05e0bbe00e9c93ac01277ffb10"
-    },
-    {
-      "path": "cliente-demo.html",
-      "bytes": 14950,
-      "sha256": "11d9bac4f04221a464bf688692c26789a09969fd813a328cdbd1c6297d9ab5f9"
-    },
-    {
-      "path": "cliente.html",
-      "bytes": 15120,
-      "sha256": "c289c7da9bcc0e56ca75523c2e630d63f784e021225cae37f96eb14755bdaba3"
-    },
-    {
-      "path": "COMO-PUBLICAR.md",
-      "bytes": 18603,
-      "sha256": "d7ff0895aa809b26dbc65da3afb4fb586db74099a5f68f860dd860377c8d4ce7"
     },
     {
       "path": "conecty-compartilhar-v1.png",
@@ -327,16 +367,6 @@
       "path": "conecty-logo.png",
       "bytes": 5711,
       "sha256": "f6de9ba3a6b172f7ff4f2ef082cd3c7817ea2724df69c3f452798f73a5d609d9"
-    },
-    {
-      "path": "DFC-AUTOMATICA.md",
-      "bytes": 3743,
-      "sha256": "19c0830394e1e20d980669e788c50e2e3ed53792070220fa559e69298e0f4fe8"
-    },
-    {
-      "path": "DFC-PERSONALIZACAO.md",
-      "bytes": 3743,
-      "sha256": "19c0830394e1e20d980669e788c50e2e3ed53792070220fa559e69298e0f4fe8"
     },
     {
       "path": "favicon.ico",
@@ -355,28 +385,18 @@
     },
     {
       "path": "index.html",
-      "bytes": 15133,
-      "sha256": "45c0315666b1661e81cba17f4b2f3907459d2c6e856395ddbbcf3020f163c2fb"
+      "bytes": 15092,
+      "sha256": "d63a9ee831a807a3da3a8da771428eeb400574fde9c0568659a41b037a8c723f"
     },
     {
       "path": "instalar-cliente.html",
-      "bytes": 15154,
-      "sha256": "46ffc49e6271e3428a6ee5641671bbedb45196c90060360c2cb58c264d4e5988"
+      "bytes": 15113,
+      "sha256": "fd78897064653512795f40dd508a02f8e420c34392316321b7a2f5c85269397e"
     },
     {
       "path": "login-cliente.html",
-      "bytes": 15148,
-      "sha256": "11e15a48dfc558f516e574ff67965a046b5d46c34be3e1da05d4537e64e92ca5"
-    },
-    {
-      "path": "LOGO-E-HORARIO.md",
-      "bytes": 8327,
-      "sha256": "b49bd61b1662526c0f86abf348cba9809b46023b5b2c842ae5762525e14661e2"
-    },
-    {
-      "path": "Manrope-OFL.txt",
-      "bytes": 4387,
-      "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+      "bytes": 15107,
+      "sha256": "ba8f4c419766723536ebda87c5794d1df1c1e4d4630ce9efbe2ef0788f726fda"
     },
     {
       "path": "manrope.woff2",
@@ -384,24 +404,9 @@
       "sha256": "a30ddcd349703aff7464c34bef3fffdff405ee50c113440d7c8693c02d210972"
     },
     {
-      "path": "OPERACAO-E-RECUPERACAO-R11.md",
-      "bytes": 6165,
-      "sha256": "e255cec438168037e9f1ba135ac7d7c292146629474d89979feafdab5b0fcd2d"
-    },
-    {
-      "path": "PASSO-A-PASSO-OMIE.md",
-      "bytes": 18603,
-      "sha256": "d7ff0895aa809b26dbc65da3afb4fb586db74099a5f68f860dd860377c8d4ce7"
-    },
-    {
-      "path": "PASSO-A-PASSO-SUPABASE.md",
-      "bytes": 18603,
-      "sha256": "d7ff0895aa809b26dbc65da3afb4fb586db74099a5f68f860dd860377c8d4ce7"
-    },
-    {
-      "path": "README.md",
-      "bytes": 886,
-      "sha256": "ff9374ef5302309309cc50738dfc795645fc08ab6f5ae7e3a8dd9fde9355abc5"
+      "path": "manual-interno.pdf",
+      "bytes": 653673,
+      "sha256": "a1b0d44ef6eabeb52e8899c0cea3b260d197ac155bb3ceec40584c6f70702b21"
     }
   ]
 }
