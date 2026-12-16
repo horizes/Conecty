@@ -1,5 +1,5 @@
 {
-  "release": "R49-2026-12-16",
+  "release": "R50-2026-12-16",
   "api": "conecty-api-v47",
   "tests": 298,
   "files": [
@@ -76,7 +76,7 @@
     {
       "path": "admin.html",
       "bytes": 15111,
-      "sha256": "2ab06103e16fbbb6720bfb4a3f0f59420d23cdd23d02709506312d505c60b53d"
+      "sha256": "4ae1a4871e13d8d867701c4c58946d5f589af72f1c320bac5e1c84505c1ea20d"
     },
     {
       "path": "admin/icon-192.png",
@@ -91,7 +91,7 @@
     {
       "path": "admin/index.html",
       "bytes": 15107,
-      "sha256": "c6712daf58ec6163f1edb7691fc71167c3748c48680773cb3f6890779dc760b8"
+      "sha256": "dce0c314d05105bea7d17f72fad7ed42b3a216be7e3ad5f1346dca57c6d5f7ea"
     },
     {
       "path": "admin/manifest.webmanifest",
@@ -114,9 +114,9 @@
       "sha256": "65206a67e828ed7fd133afe0c22db96615979db88ba5fcc711618d72a5ab253c"
     },
     {
-      "path": "assets/admin-XNI7JKFF.js",
-      "bytes": 94293,
-      "sha256": "96433783f1ac4b18b7fcb4d20c30151559eccbf8e71e6fc72a2b3fb5219fc0d1"
+      "path": "assets/admin-FOX4WXHP.js",
+      "bytes": 94296,
+      "sha256": "7534fc7f73a96cdd932156ba7dd88bdfe4c9af81ca016a4cae02d88bc313deeb"
     },
     {
       "path": "assets/client-VPWPVOZC.js",
@@ -254,11 +254,6 @@
       "sha256": "1eb06c8182ee02397b769034940b120309930b38413c1da1cb99260e5ddda344"
     },
     {
-      "path": "assets/start-0f76510a51fa.js",
-      "bytes": 1450,
-      "sha256": "0f76510a51fa0f7bbe9818ee251a24e1eb18dd49293fe28a466e42d7e8a66f03"
-    },
-    {
       "path": "assets/start-1de8d9125cfd-admin.js",
       "bytes": 1451,
       "sha256": "7e2dd1383686f102b6d45036322fa99857c6901584216d0d83960ec13923f2cb"
@@ -292,6 +287,11 @@
       "path": "assets/start-f8098108fa89.js",
       "bytes": 1458,
       "sha256": "f8098108fa891a7d571c63732f047e945ef233af20987215cc602f27fcadc4b3"
+    },
+    {
+      "path": "assets/start-fbbb639f59ba.js",
+      "bytes": 1450,
+      "sha256": "fbbb639f59ba9f75ad483b74e53b2a529e15e8fe9ad1e54cd5c8224b0ca6a1ef"
     },
     {
       "path": "assets/style-a2813be88700.css",
@@ -386,7 +386,7 @@
     {
       "path": "index.html",
       "bytes": 15111,
-      "sha256": "2ab06103e16fbbb6720bfb4a3f0f59420d23cdd23d02709506312d505c60b53d"
+      "sha256": "4ae1a4871e13d8d867701c4c58946d5f589af72f1c320bac5e1c84505c1ea20d"
     },
     {
       "path": "instalar-cliente.html",
