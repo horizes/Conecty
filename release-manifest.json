@@ -1,7 +1,7 @@
 {
-  "release": "R44-2026-12-15",
-  "api": "conecty-api-v44",
-  "tests": 281,
+  "release": "R45-2026-12-15",
+  "api": "conecty-api-v46",
+  "tests": 283,
   "files": [
     {
       "path": ".nojekyll",
@@ -76,7 +76,7 @@
     {
       "path": "admin.html",
       "bytes": 15092,
-      "sha256": "643cb795a9129bde2af24403fb383f76242c775107fb16ca1f285a8c1934f297"
+      "sha256": "4f7dd4b21149b217f23320d24275435c11b70924918d8ff5d5b168e008d08269"
     },
     {
       "path": "admin/icon-192.png",
@@ -91,7 +91,7 @@
     {
       "path": "admin/index.html",
       "bytes": 15088,
-      "sha256": "7139117da25663bc37f8c334d1e41aef5304062bc4e052f4528047d5e5c2f222"
+      "sha256": "6ca6a8d2acfb2894539e4a8e949882b2149b57893749e716021262a41dd316af"
     },
     {
       "path": "admin/manifest.webmanifest",
@@ -101,7 +101,7 @@
     {
       "path": "admin/painel.html",
       "bytes": 15125,
-      "sha256": "afc58027b5fe89e70a0aa800b7d48e03719eb50c20a7e16f5f0cc915fe29d68e"
+      "sha256": "baa01036d6ebfe3bbb9b6602c1354711a6a433d6fe1431dbbe7090b9b0c2c481"
     },
     {
       "path": "admin/sw.js",
@@ -114,14 +114,14 @@
       "sha256": "65206a67e828ed7fd133afe0c22db96615979db88ba5fcc711618d72a5ab253c"
     },
     {
-      "path": "assets/admin-Z7RC523C.js",
-      "bytes": 90794,
-      "sha256": "fce86d29bbeee6b28c35aa7a98229f8eb7a93cab5c8e84a350f9243b5fd06053"
+      "path": "assets/admin-E66BD623.js",
+      "bytes": 91204,
+      "sha256": "1df04d041d03c942308cae037dd2ebcdecf7ae7a5e16a55baf8e75d13bb17d5e"
     },
     {
-      "path": "assets/client-AHZJBU7Q.js",
+      "path": "assets/client-KEHRUGL5.js",
       "bytes": 1482,
-      "sha256": "bd0fdb4766b65663f500163d3dd956831061ab2f513898567c9f69bfced0ce59"
+      "sha256": "5ac031e810c51409cec72d0d58dc98f24679b994f833a1e6d371596c4a7c0c75"
     },
     {
       "path": "assets/demo-M3BLHSBK.js",
@@ -264,19 +264,14 @@
       "sha256": "260825eb75390249fa503bd994dd998d36e7c37d59877139d375ea6dc2ddee4f"
     },
     {
+      "path": "assets/start-2cb4911de98e.js",
+      "bytes": 1444,
+      "sha256": "2cb4911de98e3a17ab26c7ec13f64fdf6ce7428d6dab567f7c26bc0aa2414973"
+    },
+    {
       "path": "assets/start-30eb766bde0c.js",
       "bytes": 1444,
       "sha256": "30eb766bde0c7e397a069f304ea314b66bab8399378007eb460b14ec8596b5f6"
-    },
-    {
-      "path": "assets/start-4ba4453c3697-admin.js",
-      "bytes": 1445,
-      "sha256": "234b4c6b035885c0d82a3cc84e39f5caf77e260aa957e5ba1fdb2263a017fa07"
-    },
-    {
-      "path": "assets/start-4ba4453c3697.js",
-      "bytes": 1446,
-      "sha256": "4ba4453c3697d347af53137dd01486163b4e63db87175421ec13009265735bec"
     },
     {
       "path": "assets/start-5c622e22698a.js",
@@ -294,34 +289,39 @@
       "sha256": "b332ce5f0a0e4c7f5ac99f46a4b31febee410759077ba4fc0ec5c81303b6fc3f"
     },
     {
-      "path": "assets/start-f632c9bbb60b.js",
-      "bytes": 1444,
-      "sha256": "f632c9bbb60b27d34aa8be0ee86ab8ce28d53cb5b8d2addb6029339363b26b3a"
+      "path": "assets/start-c0c8921bd0de-admin.js",
+      "bytes": 1445,
+      "sha256": "f564af7354cc9ebe9b6c222f10a83fd76636d0d950690d4a6553294ceb2cfcee"
     },
     {
-      "path": "assets/style-999a2957d3c4.css",
-      "bytes": 220935,
-      "sha256": "999a2957d3c4258180aae54e47b6d7fe76a676b3ad7fdd92c5a887ac9c7c607d"
+      "path": "assets/start-c0c8921bd0de.js",
+      "bytes": 1446,
+      "sha256": "c0c8921bd0de081a58471b081f96f6b6c0c1f367b352ff1d926bfdbcc879554e"
+    },
+    {
+      "path": "assets/style-cbe6c1127c49.css",
+      "bytes": 222276,
+      "sha256": "cbe6c1127c49097e89a3127d837a67b5f7af3bc69270e1c25a933031354972fa"
     },
     {
       "path": "cadastro-admin.html",
       "bytes": 14993,
-      "sha256": "66db510089fabba143cc1be08f0913ee5ccec85be6152249b05f5c709131d69b"
+      "sha256": "1fc8549314b603e1d43ed2d790183311e904ecc5ddc07b5f7216c6ab6713380c"
     },
     {
       "path": "cadastro-cliente.html",
       "bytes": 14985,
-      "sha256": "ce065703978310a9be611355f6e797e38cba3e48bb407c5593f744e6d3319237"
+      "sha256": "6406bb9210fc716580660b4e3a326d710450c74c58bfda8495d13efa9a4781db"
     },
     {
       "path": "cliente-demo.html",
       "bytes": 14909,
-      "sha256": "728583e52e9825e43f4395b79eba82af4254eabb53ab55ea6fad963bde3de67b"
+      "sha256": "7c888cb0a0be924cc2210ac7ab86c9043814b403540602e20838ae348ead2e99"
     },
     {
       "path": "cliente.html",
       "bytes": 15127,
-      "sha256": "6c06d9c061756d5717cc623340c1618494e85ea54992a4bbabcbcef32ce0a0c6"
+      "sha256": "430fa15a76be2a9702f07803186ab735e97ec0e34df6136b13b0fab32f6f98fa"
     },
     {
       "path": "cliente/icon-192.png",
@@ -336,12 +336,12 @@
     {
       "path": "cliente/index.html",
       "bytes": 15095,
-      "sha256": "0516feeca36147f58cb976305b221eba566f78a3fe484320194980cf8f11a957"
+      "sha256": "0111408f95afde3f1ee70b9dbaf6635276baa6f04329bb614aa1476219307137"
     },
     {
       "path": "cliente/instalar.html",
       "bytes": 15098,
-      "sha256": "92806aaf9a193f03d50335a7809acd40f94d56224b46418aa93ef5c123d511d5"
+      "sha256": "214f00e21c5a51bcac624b5e5e91990d9fcc8123dca430f5b5c3e804f303c4fb"
     },
     {
       "path": "cliente/manifest.webmanifest",
@@ -351,7 +351,7 @@
     {
       "path": "cliente/painel.html",
       "bytes": 15121,
-      "sha256": "7946adb271f8716e5f2b0c7e26cb73a2b891b36ec0d0b0406369750791598cc3"
+      "sha256": "1b1430407e530db8659b3616266863390796cd4e5acab1a76da5cd24cddbb9ac"
     },
     {
       "path": "cliente/sw.js",
@@ -391,17 +391,17 @@
     {
       "path": "index.html",
       "bytes": 15092,
-      "sha256": "643cb795a9129bde2af24403fb383f76242c775107fb16ca1f285a8c1934f297"
+      "sha256": "4f7dd4b21149b217f23320d24275435c11b70924918d8ff5d5b168e008d08269"
     },
     {
       "path": "instalar-cliente.html",
       "bytes": 15113,
-      "sha256": "2bc2385cf73fe3e01103af4cb0376deaf4e19f65b46a8732d545d5e30ace94bd"
+      "sha256": "6480a095ae3d6a65a34df0048276d72f23c87455d328d22aa264631bb4fb44b9"
     },
     {
       "path": "login-cliente.html",
       "bytes": 15107,
-      "sha256": "8998918a1682ee3220c87b130f119e3490ad942df922582eddfc759ade7e7e4f"
+      "sha256": "717999e167887497ffb6ca76381fc8ffa7bf458c2e966d999029755814866590"
     },
     {
       "path": "manrope.woff2",
