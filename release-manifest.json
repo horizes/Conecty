@@ -1,5 +1,5 @@
 {
-  "release": "R47-2026-12-16",
+  "release": "R48-2026-12-16",
   "api": "conecty-api-v46",
   "tests": 292,
   "files": [
@@ -101,7 +101,7 @@
     {
       "path": "admin/painel.html",
       "bytes": 15144,
-      "sha256": "c337cbe72c6d60ba24c3314beb30024ebf000c51da5a94d78955f3d43feaa29b"
+      "sha256": "45bbdf7c4725c019022c583cafd139b97aa443a9c562717e2eb083d7ea153282"
     },
     {
       "path": "admin/sw.js",
@@ -119,14 +119,14 @@
       "sha256": "e65ee1cfa3ed430f66a73cdbdefcd3ef66f8906ea70c15360a9ab7138ca1aad4"
     },
     {
-      "path": "assets/client-O3IIRIGN.js",
+      "path": "assets/client-S5MATEWB.js",
       "bytes": 1453,
-      "sha256": "cd9457d7f46523a21dc115bb102f1d8ba8c2023d1a516353057630da4e2c2d4d"
+      "sha256": "40c36743fdc2c4cd81f0da488d66ba95b33c659bf724c660af7c3b1b3bed00cd"
     },
     {
-      "path": "assets/demo-PD5WEKED.js",
+      "path": "assets/demo-6MMU5MAP.js",
       "bytes": 600,
-      "sha256": "569b9c751030192af68ece0bb64b596f13dd3cf4f9920fa5fb5f0dc24f15b221"
+      "sha256": "2a366c0b56569d7dfbba77ee9c8e2a66f609ad808c3b5d1b5019e7dfd3a83a5c"
     },
     {
       "path": "assets/install-6GFT2VF2.js",
@@ -199,11 +199,6 @@
       "sha256": "f803f9a4ab44f4e2ae68b33f043f4dacca3a775d7cb3780ae8e067cad3bdfe80"
     },
     {
-      "path": "assets/shared-K2UVD52W.js",
-      "bytes": 494699,
-      "sha256": "0798d99804c846599161f65d40c0dba8eaaacd94841406c4ab9d066284477e7b"
-    },
-    {
       "path": "assets/shared-N2CXHK2I.js",
       "bytes": 34616,
       "sha256": "fe321036bc7309032125312f170c9322af5fa4f6e005b80229738f2b459fa478"
@@ -222,6 +217,11 @@
       "path": "assets/shared-OL5I5Z75.js",
       "bytes": 1682,
       "sha256": "542ea672d0f74a24104bca707368568d358a923de57304079b6a7db0d0846ac2"
+    },
+    {
+      "path": "assets/shared-SDUOBB6P.js",
+      "bytes": 495008,
+      "sha256": "9c638799ba376fee4eac0684bc39454b48413dd0c7f64243cec55ad44799eefd"
     },
     {
       "path": "assets/shared-TPP674XQ.js",
@@ -259,16 +259,6 @@
       "sha256": "37caac3c3aa70955cddae9f8c339339f542dfb775da747d21e7f41b8751d292e"
     },
     {
-      "path": "assets/start-472b70507619-admin.js",
-      "bytes": 1451,
-      "sha256": "128158f2bd987a5f900f41ebe5510ca9dd16180ccfa933a4120a608afb402d2c"
-    },
-    {
-      "path": "assets/start-472b70507619.js",
-      "bytes": 1452,
-      "sha256": "472b705076192aa7ede4ee0951ca22d623ac8ee3e3cad6d6b62ccdae186c851b"
-    },
-    {
       "path": "assets/start-48b652015b58.js",
       "bytes": 1450,
       "sha256": "48b652015b58093571df0a17db980ed7ae9d1c22e482f79ab155c305d2ff4df3"
@@ -284,9 +274,19 @@
       "sha256": "8b597ab90e5d579c1cf161bf6188733bd042d048e67b96cb404cc144187c175c"
     },
     {
-      "path": "assets/start-c51f512b8c16.js",
+      "path": "assets/start-a46b4460f31c.js",
       "bytes": 1450,
-      "sha256": "c51f512b8c16ca7c261ab6fa4804b6e4ed0cd117b26f9ea0dd9fabb4ce6a8765"
+      "sha256": "a46b4460f31c37d16b6d8db8bf698788bcf7c8687604b9036c31175986b0309a"
+    },
+    {
+      "path": "assets/start-c595d37b3339-admin.js",
+      "bytes": 1451,
+      "sha256": "989c30f0c97c4d9a0ca1d9966a2f65d6065a83fc84284dfd02611c8d2e91bab9"
+    },
+    {
+      "path": "assets/start-c595d37b3339.js",
+      "bytes": 1452,
+      "sha256": "c595d37b3339e949871f5d80a3baab31f3f46460b635c66104f097ea9dd525c4"
     },
     {
       "path": "assets/start-f8098108fa89.js",
@@ -311,12 +311,12 @@
     {
       "path": "cliente-demo.html",
       "bytes": 14928,
-      "sha256": "fac5dd01a1c418151d80242493d6015fe0695bb1b94bdababe0c49384d0d1942"
+      "sha256": "bc971491a64c9708c9c202af6ad07ccf8a074f5cf1770b59c99ae0a0ad517c2e"
     },
     {
       "path": "cliente.html",
       "bytes": 15146,
-      "sha256": "34f0abc61a9b1bfa78ebe08bd8c4cedc9be9252d376891c91caca9f753a8deec"
+      "sha256": "1582e081a05683ee6dd1b2863a948fcf88472d1d55266c33fc20ec9350a31e7a"
     },
     {
       "path": "cliente/icon-192.png",
@@ -346,7 +346,7 @@
     {
       "path": "cliente/painel.html",
       "bytes": 15140,
-      "sha256": "d5d86bd95a6c504b1678e698a7bea62a8dc571ab2b64e03a920b9df2e457fe05"
+      "sha256": "85181170925a1af450c9661ac79dd930a5cbaa96abf79befbeb32e917a7273fb"
     },
     {
       "path": "cliente/sw.js",
