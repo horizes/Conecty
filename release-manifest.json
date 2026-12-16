@@ -101,7 +101,7 @@
     {
       "path": "admin/painel.html",
       "bytes": 15144,
-      "sha256": "5526af04c91397fb9219c2db0906ce17c8bac98deccc3cea624267c230933ac3"
+      "sha256": "d74ca015d5bb26a58e95d7d3644731008908a9dd18d2d5543e525a941d0a1acb"
     },
     {
       "path": "admin/sw.js",
@@ -119,14 +119,14 @@
       "sha256": "e65ee1cfa3ed430f66a73cdbdefcd3ef66f8906ea70c15360a9ab7138ca1aad4"
     },
     {
-      "path": "assets/client-KFPANXBK.js",
+      "path": "assets/client-WCPIY5AR.js",
       "bytes": 1453,
-      "sha256": "ca8bebc023a0100ddfb2e304c4c511cccf10ceaa56db123549722705daea7a0b"
+      "sha256": "424e1cbc507273b230e604da3f1f983b806c0de6e8b9543c3f7324ae56a54a9a"
     },
     {
-      "path": "assets/demo-NTI22JRJ.js",
+      "path": "assets/demo-B3IULFRG.js",
       "bytes": 600,
-      "sha256": "e31d09b26de6584b2ab01eb14bb045caa883cee30380a1aca4e67ff9badfac83"
+      "sha256": "2bad7e31f6bcf05edf7ee65180daf85820e0af149c72043c50e68739cfc851f8"
     },
     {
       "path": "assets/install-6GFT2VF2.js",
@@ -204,6 +204,11 @@
       "sha256": "fe321036bc7309032125312f170c9322af5fa4f6e005b80229738f2b459fa478"
     },
     {
+      "path": "assets/shared-NEIAWRQ4.js",
+      "bytes": 494668,
+      "sha256": "44b2c45f3073b88aac23415368e4c2af1f383f88e5c3d24357573e71d05c8682"
+    },
+    {
       "path": "assets/shared-NFJYRPBR.js",
       "bytes": 15880,
       "sha256": "a6cdf0354e45a973a21b98d9ef5dc802503a7ef9fdd5840c4b45077f084a295d"
@@ -212,11 +217,6 @@
       "path": "assets/shared-O2V73724.js",
       "bytes": 7404,
       "sha256": "5450c73d6cb7fcc550a0d9e53ffb312a5826aa650f0cfa539b36b428f4d693ca"
-    },
-    {
-      "path": "assets/shared-O6WQQHJQ.js",
-      "bytes": 494656,
-      "sha256": "4430c30d0c2d1dc4baf83bc7dc26a0f6fd463f5b097ba7f42c7c01724aeeaf59"
     },
     {
       "path": "assets/shared-OL5I5Z75.js",
@@ -254,24 +254,9 @@
       "sha256": "1eb06c8182ee02397b769034940b120309930b38413c1da1cb99260e5ddda344"
     },
     {
-      "path": "assets/start-1ae00b58e806-admin.js",
-      "bytes": 1451,
-      "sha256": "a65acb405f88809611b70ba24773034c4337912e82590d9170ca3cce5ad31ccc"
-    },
-    {
-      "path": "assets/start-1ae00b58e806.js",
-      "bytes": 1452,
-      "sha256": "1ae00b58e806b4a5884bd2d1b2819fe620e689f3e88006a639a361881ff6d66b"
-    },
-    {
       "path": "assets/start-37caac3c3aa7.js",
       "bytes": 1451,
       "sha256": "37caac3c3aa70955cddae9f8c339339f542dfb775da747d21e7f41b8751d292e"
-    },
-    {
-      "path": "assets/start-4001f09c48db.js",
-      "bytes": 1450,
-      "sha256": "4001f09c48dbadb309bc73dd257d800ee675b8cbfb96075dfb101e520e0abcea"
     },
     {
       "path": "assets/start-48b652015b58.js",
@@ -279,9 +264,24 @@
       "sha256": "48b652015b58093571df0a17db980ed7ae9d1c22e482f79ab155c305d2ff4df3"
     },
     {
+      "path": "assets/start-6aa433c11cee-admin.js",
+      "bytes": 1451,
+      "sha256": "bf9605deb047f35e6d83b8cb73373a1a4a2fc8f9e2698b0b145c8e488356afa9"
+    },
+    {
+      "path": "assets/start-6aa433c11cee.js",
+      "bytes": 1452,
+      "sha256": "6aa433c11cee5f97807c7deeeca95e5a9a429ad61f9708bae58845bbeacf61e4"
+    },
+    {
       "path": "assets/start-6c1c0cbc9f89.js",
       "bytes": 1453,
       "sha256": "6c1c0cbc9f89fbdbe268ce0d9d2e21ebbbb50517f5eb7e514c555f8e7c99ba4f"
+    },
+    {
+      "path": "assets/start-827c9b90d96c.js",
+      "bytes": 1450,
+      "sha256": "827c9b90d96c4790b0e9c22e1afdcf6d287ce033abceba02447f7f0b98fdd361"
     },
     {
       "path": "assets/start-8b597ab90e5d.js",
@@ -311,12 +311,12 @@
     {
       "path": "cliente-demo.html",
       "bytes": 14928,
-      "sha256": "33de6861c338ab7689a6e9b07e289d2b86c0792e5379c5827902250ca98ffd65"
+      "sha256": "741b1f0d8deeb8816fac01b7688d1e15a1fab91210551b346be399ebe5e38c2b"
     },
     {
       "path": "cliente.html",
       "bytes": 15146,
-      "sha256": "67017edadf56305629b612ea572956bb1e5abccf648569d1ff1bacdbd12b1c26"
+      "sha256": "fda77d915150c1c9e236a48ae7f946e78d01cfe20050036a9d9f507c80ea9e13"
     },
     {
       "path": "cliente/icon-192.png",
@@ -346,7 +346,7 @@
     {
       "path": "cliente/painel.html",
       "bytes": 15140,
-      "sha256": "41f2bcec99b6a89d8451b409dce19a3ef7153eee063a334e2a804550efc9ef31"
+      "sha256": "4fc571bf7e56d90c83f1cfb6ccf9968cd56a15481b505d886cc319928147ba27"
     },
     {
       "path": "cliente/sw.js",
